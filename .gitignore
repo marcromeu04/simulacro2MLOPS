@@ -9,5 +9,7 @@ wheels/
 # Entorno virtual (se recrea con uv sync)
 .venv
 
+.env
+models/
 # Caches
 .pytest_cache/
